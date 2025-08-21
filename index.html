@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Samantha's Golden Bites</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-image: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092'); 
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      color: white;
+      text-align: center;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: goldenrod;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.4); 
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      margin-bottom: 20px;
+      color: goldenrod;
+    }
+
+    .hero p {
+      font-size: 22px;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .hero a.button {
+      background-color: goldenrod;
+      color: black;
+      padding: 15px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .hero a.button:hover {
+      background-color: white;
+      color: goldenrod;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="About us.html">About</a>
+    <a href="Booking.html">Booking</a>
+    <a href="Contact us.html">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to Samantha's Golden Bites</h1>
+    <p>Delicious meals, cozy ambiance, and unforgettable experiences awaits you. Come dine with us today.</p>
+    <a href="menu.html" class="button">View Menu</a>
+  </div>
+
+</body>
+</html>

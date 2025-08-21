@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu – Samantha's Bites</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color:rgb(255, 218, 170);
+      color: #333;
+      padding-top: 80px;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: goldenrod;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header h1 {
+      font-size: 48px;
+      color: goldenrod;
+    }
+    .menu-section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .menu-category {
+      margin-bottom: 40px;
+    }
+    .menu-category h2 {
+      font-size: 32px;
+      color: #222;
+      border-bottom: 2px solid goldenrod;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px dashed #ccc;
+      transition: all 0.3s;
+    }
+    .menu-item:hover {
+      background-color: #fff2e6;
+      transform: scale(1.02);
+    }
+    .menu-item:last-child {
+      border-bottom: none;
+    }
+    .menu-item .name {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .menu-item .price {
+      font-size: 18px;
+      color: goldenrod;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: goldenrod;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      .menu-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .menu-item .price {
+        margin-top: 5px;
+      }
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      .menu-section {
+        padding: 10px;
+      }
+      header h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Menu.html">Menu</a>
+    <a href="About us.html">About</a>
+    <a href="Booking.html">Booking</a>
+    <a href="Contact us.html">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Our Menu</h1>
+    <p>Discover the flavors of Samantha's Golden Bites</p>
+  </header>
+
+  <div class="menu-section">
+    <div class="menu-category">
+      <h2>Starters</h2>
+      <div class="menu-item"><span class="name">Garlic Bread</span><span class="price">RWF 3,000</span></div>
+      <div class="menu-item"><span class="name">Vegetable Spring Rolls</span><span class="price">RWF 4,500</span></div>
+      <div class="menu-item"><span class="name">Baked Camembert</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Padron Pepper</span><span class="price">RWF 1,500</span></div>
+    </div>
+    <div class="menu-category">
+      <h2>Main Dishes</h2>
+      <div class="menu-item"><span class="name">Grilled Chicken with Fries</span><span class="price">RWF 9,000</span></div>
+      <div class="menu-item"><span class="name">Beef Brochettes</span><span class="price">RWF 10,500</span></div>
+      <div class="menu-item"><span class="name">Vegetarian Pasta</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Vegeterian tacos</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Chicken tacos</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Beef tacos</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Cheese tacos</span><span class="price">RWF 1,000</span></div>
+    </div>
+    <div class="menu-category">
+      <h2>Burgers</h2>
+      <div class="menu-item"><span class="name">Cheese Burger</span><span class="price">RWF 2,000</span></div>
+      <div class="menu-item"><span class="name">Chicken Burger</span><span class="price">RWF 2,000</span></div>
+      <div class="menu-item"><span class="name">Beef Burger</span><span class="price">RWF 2,000</span></div>
+    </div>
+    <div class="menu-category">
+      <h2>Pizza</h2>
+      <div class="menu-item"><span class="name">Cheese Pizza</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Chicken Pizza</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Tuna Pizza</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Beef Pizza</span><span class="price">RWF 1,500</span></div>
+    </div><div class="menu-category">
+      <h2>Salads</h2>
+      <div class="menu-item"><span class="name">Chef salad</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Samantha's Golden Bites Signature salad</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Chicken Salad Bowl</span><span class="price">RWF 1,500</span></div>
+      <div class="menu-item"><span class="name">Fruit Salad</span><span class="price">RWF 1,500</span></div>
+    </div>
+    <div class="menu-category">
+      <h2>Desserts</h2>
+      <div class="menu-item"><span class="name">Chocolate Cake</span><span class="price">RWF 4,000</span></div>
+      <div class="menu-item"><span class="name">Fruit Salad</span><span class="price">RWF 3,500</span></div>
+      <div class="menu-item"><span class="name">Crepe (Vanilla, Strawberry, Chocolate)</span><span class="price">RWF 5,000</span></div>
+      <div class="menu-item"><span class="name">Ice Cream</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Chocolate Croissant</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Macaroons</span><span class="price">RWF 500</span></div>
+      <div class="menu-item"><span class="name">Dalgona</span><span class="price">RWF 500</span></div>
+    </div>
+    <div class="menu-category">
+      <h2>Drinks</h2>
+      <div class="menu-item"><span class="name">Fresh Juice (Mango, Apple, Tree Tomato, Passion Fruit)</span><span class="price">RWF 2,500</span></div>
+      <div class="menu-item"><span class="name">Milkshake (Vanilla, Strawberry, Chocolate)</span><span class="price">RWF 2,000</span></div>
+      <div class="menu-item"><span class="name">Cocktail</span><span class="price">RWF 1,000</span></div>
+      <div class="menu-item"><span class="name">Water</span><span class="price">RWF 500</span></div>
+    </div>
+    <div class="menu-category">
+      <h2>Soda</h2>
+      <div class="menu-item"><span class="name">Fanta Citron</span><span class="price">RWF 2,000</span></div>
+      <div class="menu-item"><span class="name">Fanta Orange</span><span class="price">RWF 2,000</span></div>
+      <div class="menu-item"><span class="name">Fanta Pineapple</span><span class="price">RWF 2,000</span></div>
+      <div class="menu-item"><span class="name">Coca Cola</span><span class="price">RWF 2,000</span></div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Samantha's Bites. All rights reserved.</p>
+    <p>📍 Kagugu, Kigali, Rwanda | ☎ +250 783352710 | ✉ info@samanthasgoldenbites.rw</p>
+    <div class="social-links">
+      <a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>
